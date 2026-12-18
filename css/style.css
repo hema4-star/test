@@ -1,0 +1,257 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f9f4;
+    color: #333;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #145a32;
+    padding: 15px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 25px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #a9dfbf;
+}
+
+/* Home Section */
+.hero {
+    height: 550px;
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero-content h3 {
+    font-size: 28px;
+    color: #a9dfbf;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #27ae60;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #145a32;
+}
+
+/* About Section */
+.about {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.about h2,
+.crops h2,
+.services h2,
+.contact h2 {
+    font-size: 32px;
+    color: #145a32;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Crops Section */
+.crops {
+    padding: 65px 8%;
+    text-align: center;
+    background-color: #eafaf1;
+}
+
+.crop-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.crop-card {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.crop-card:hover {
+    transform: translateY(-8px);
+}
+
+.crop-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.crop-card h3 {
+    color: #145a32;
+    margin: 15px;
+    font-size: 23px;
+}
+
+.crop-card p {
+    padding: 0 15px 20px;
+    font-size: 16px;
+}
+
+/* Services Section */
+.services {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px 20px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    background-color: #eafaf1;
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    color: #145a32;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.6;
+}
+
+/* Contact Section */
+.contact {
+    background-color: #eafaf1;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.contact p {
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #145a32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navbar ul li {
+        margin: 0;
+    }
+
+    .hero {
+        height: 450px;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .hero-content h3 {
+        font-size: 22px;
+    }
+
+    .crop-card,
+    .service-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
